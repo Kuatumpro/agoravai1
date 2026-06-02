@@ -1,0 +1,6 @@
+{
+  "name": "Imobiliária Elite",
+  "description": "Portfólio de imóveis de alto padrão com gerenciamento dinâmico de novos imóveis e leads para corretores integrado no painel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
